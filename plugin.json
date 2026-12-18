@@ -1,0 +1,17 @@
+{
+  "name": "pro-salary-equity-offer-negotiation",
+  "displayName": "Ethical, Data-Backed Salary, Bonus, and Equity Offer Negotiation (Đàm phán lương, thưởng và cổ phần dựa trên dữ liệu một cách khéo léo)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pro-salary-equity-offer-negotiation",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Ethical, Data-Backed Salary, Bonus, and Equity Offer Negotiation | Đàm phán lương, thưởng và cổ phần dựa trên dữ liệu một cách khéo léo - Chuẩn bị chiến lược thương lượng hợp tác dựa",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pro-salary-equity-offer-negotiation (Đàm phán lương, thưởng và cổ phần dựa trên dữ liệu một cách khéo léo) to my current task",
+    "Validate inputs and checklist for pro-salary-equity-offer-negotiation"
+  ]
+}
